@@ -3,7 +3,7 @@ name: mcte-ipsec-sitetosite-test
 hosts:
   - name: ipsec
     base_box:
-      image: IPsec-SiteToSite-Gateway
+      image: IPsec-SiteToSite-Gateway-v1.1
       mgmt_user: ubuntu
     flavor: crczp.medium
 
